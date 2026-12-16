@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 500">
+  <defs>
+    <linearGradient id="ivory" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fffef5"/>
+      <stop offset=".65" stop-color="#fff7e6"/>
+      <stop offset="1" stop-color="#efdfc5"/>
+    </linearGradient>
+    <filter id="shade" x="-40%" width="180%" y="-40%" height="200%">
+      <feDropShadow dx="2" dy="16" stdDeviation="10" flood-color="#031e19" flood-opacity=".48"/>
+    </filter>
+    <path id="heart" d="M50 93C32 78 2 54 2 30A26 26 0 0 1 50 18 26 26 0 0 1 98 30C98 54 68 78 50 93Z"/>
+    <path id="diamond" d="M50 1Q69 31 92 50 69 69 50 99 31 69 8 50 31 31 50 1Z"/>
+    <path id="spade" d="M50 0C43 16 3 37 3 58a23 23 0 0 0 43 12Q44 88 29 98H71Q56 88 54 70a23 23 0 0 0 43-12C97 37 57 16 50 0Z"/>
+    <path id="star" d="M0 -25Q2 -3 18 0 2 3 0 25-2 3-18 0-2-3 0-25"/>
+    <g id="paper">
+      <rect x="-108" y="-151" width="216" height="302" rx="19" fill="url(#ivory)" filter="url(#shade)"/>
+      <rect x="-100" y="-143" width="200" height="286" rx="13" fill="none" stroke="#cab692" stroke-width="1.5"/>
+      <path d="M-44-128H84v182M44 128H-84V-54" stroke="#cfb790" fill="none"/>
+      <path d="m84-133 5 5-5 5-5-5zm-168 256 5 5-5 5-5-5z" fill="#c49f6d"/>
+    </g>
+    <g id="index-heart" transform="translate(-73 -93)">
+      <text text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="42">A</text>
+      <use href="#heart" transform="translate(-13 8) scale(.26)"/>
+    </g>
+    <g id="index-diamond" transform="translate(-73 -93)">
+      <text text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="42">A</text>
+      <use href="#diamond" transform="translate(-13 8) scale(.26)"/>
+    </g>
+    <g id="index-spade" transform="translate(-73 -93)">
+      <text text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="42">A</text>
+      <use href="#spade" transform="translate(-13 8) scale(.26)"/>
+    </g>
+  </defs>
+  <g transform="translate(330 250)" fill="none" stroke="#efcb82">
+    <circle r="223" opacity=".32"/>
+    <circle r="232" opacity=".37" stroke-dasharray="1 9" stroke-linecap="round" stroke-width="2"/>
+    <g opacity=".56">
+      <path transform="rotate(0)" d="M0 -180v-46"/>
+      <path transform="rotate(10)" d="M0 -180v-25"/>
+      <path transform="rotate(20)" d="M0 -180v-25"/>
+      <path transform="rotate(30)" d="M0 -180v-46"/>
+      <path transform="rotate(40)" d="M0 -180v-25"/>
+      <path transform="rotate(50)" d="M0 -180v-25"/>
+      <path transform="rotate(60)" d="M0 -180v-46"/>
+      <path transform="rotate(70)" d="M0 -180v-25"/>
+      <path transform="rotate(80)" d="M0 -180v-25"/>
+      <path transform="rotate(90)" d="M0 -180v-46"/>
+      <path transform="rotate(100)" d="M0 -180v-25"/>
+      <path transform="rotate(110)" d="M0 -180v-25"/>
+      <path transform="rotate(120)" d="M0 -180v-46"/>
+      <path transform="rotate(130)" d="M0 -180v-25"/>
+      <path transform="rotate(140)" d="M0 -180v-25"/>
+      <path transform="rotate(150)" d="M0 -180v-46"/>
+      <path transform="rotate(160)" d="M0 -180v-25"/>
+      <path transform="rotate(170)" d="M0 -180v-25"/>
+      <path transform="rotate(180)" d="M0 -180v-46"/>
+      <path transform="rotate(190)" d="M0 -180v-25"/>
+      <path transform="rotate(200)" d="M0 -180v-25"/>
+      <path transform="rotate(210)" d="M0 -180v-46"/>
+      <path transform="rotate(220)" d="M0 -180v-25"/>
+      <path transform="rotate(230)" d="M0 -180v-25"/>
+      <path transform="rotate(240)" d="M0 -180v-46"/>
+      <path transform="rotate(250)" d="M0 -180v-25"/>
+      <path transform="rotate(260)" d="M0 -180v-25"/>
+      <path transform="rotate(270)" d="M0 -180v-46"/>
+      <path transform="rotate(280)" d="M0 -180v-25"/>
+      <path transform="rotate(290)" d="M0 -180v-25"/>
+      <path transform="rotate(300)" d="M0 -180v-46"/>
+      <path transform="rotate(310)" d="M0 -180v-25"/>
+      <path transform="rotate(320)" d="M0 -180v-25"/>
+      <path transform="rotate(330)" d="M0 -180v-46"/>
+      <path transform="rotate(340)" d="M0 -180v-25"/>
+      <path transform="rotate(350)" d="M0 -180v-25"/>
+    </g>
+  </g>
+  <g transform="translate(205 280) rotate(-23)" fill="#be273c">
+    <use href="#paper"/>
+    <use href="#index-heart"/>
+    <use href="#index-heart" transform="rotate(180)"/>
+    <use href="#heart" transform="translate(-54 -54) scale(1.08)"/>
+    <use href="#star" fill="#ffc874" transform="scale(.58)"/>
+  </g>
+  <g transform="translate(455 280) rotate(23)" fill="#be273c">
+    <use href="#paper"/>
+    <use href="#index-diamond"/>
+    <use href="#index-diamond" transform="rotate(180)"/>
+    <use href="#diamond" transform="translate(-54 -54) scale(1.08)"/>
+    <use href="#star" fill="#ffc874" transform="scale(.58)"/>
+  </g>
+  <g transform="translate(330 222)" fill="#0b282a">
+    <use href="#paper"/>
+    <use href="#index-spade"/>
+    <use href="#index-spade" transform="rotate(180)"/>
+    <use href="#spade" transform="translate(-54 -54) scale(1.08)"/>
+    <use href="#star" fill="#ffc874" transform="scale(.58)"/>
+  </g>
+  <g fill="#ffda8e">
+    <use href="#star" transform="translate(93 109)"/>
+    <use href="#star" transform="translate(61 143) scale(.5)"/>
+    <use href="#star" transform="translate(567 87) scale(.55)"/>
+    <use href="#star" transform="translate(594 122) scale(.9)"/>
+    <use href="#star" transform="translate(332 438) scale(.87)"/>
+    <circle cx="289" cy="421" r="3"/>
+    <circle cx="378" cy="421" r="3"/>
+  </g>
+</svg>

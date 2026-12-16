@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#042e2a">
+  <meta name="description" content="How Israeli Whist handles game data on your device and at online tables.">
+  <title>Data &amp; privacy · Israeli Whist</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="alternate" hreflang="en" href="privacy.html">
+  <link rel="alternate" hreflang="he" href="he/privacy.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="index.html"><img width="34" height="34" alt="" src="mark.svg">Israeli Whist</a>
+      <nav aria-label="Main">
+        <a href="index.html#rules">Rules</a>
+        <a href="index.html#scoring">Scoring</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+      <a class="language" lang="he" hreflang="he" href="he/privacy.html">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.4" ry="9.4"/><path d="M3 12h18"/></svg>
+        עברית
+      </a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="felt subhero">
+      <div class="wrap">
+        <p class="eyebrow">Israeli Whist</p>
+        <h1>Data &amp; privacy</h1>
+        <p class="lead">What stays on your device and what’s shared when you play online.</p>
+      </div>
+    </section>
+    <div class="wrap two-col secondary">
+      <section class="data">
+        <h2>On your device</h2>
+        <p>The app saves your solo game, including cards, bids and scores, so you can continue later. It remembers settings such as language, table size, scoring method, computer level and sound. If you play online, it also keeps your private-table nickname and the details needed to return to your current table.</p>
+        <h2>When you play online</h2>
+        <p>Solo play works offline. When you open online play, Firebase Authentication assigns or reuses an anonymous player ID. You don’t have to provide an email address or password. The app uses Cloud Firestore to coordinate invitations, seats, deals and turns.</p>
+        <h2>Who sees table information?</h2>
+        <p>Room records include the table code, player IDs, nicknames, settings and table status. Public waiting tables appear in the lobby and use assigned nicknames. Anyone signed into the game who has a table code can look up the room details. Choose a nickname that does not identify you and share the code only with invited players.</p>
+        <h2>Cards and scores</h2>
+        <p>The host’s device shuffles and deals all cards. The app stores each hand separately from the game record. Each player reads their own hand. The host’s device also reads hands for computer seats. The table shares the auction, contracts, cards already played and scores.</p>
+        <h2>How long do games stay?</h2>
+        <p>Starting a new solo game replaces the save for that table size. A guest who leaves before the deal gives up their seat. When a host closes a waiting table or a player ends an active game, the app requests deletion of that table and its game and hand records. Disconnecting alone does not delete a table. Abandoned tables may remain stored. Closing a table does not remove the anonymous player ID.</p>
+        <h2>This website and support email</h2>
+        <p>This guide has no advertising, tracking scripts or analytics. The calculator works in your browser and does not send your scores anywhere. If you email support, the recipient sees your email address and the details you choose to send.</p>
+      </section>
+      <aside class="felt contact">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Privacy questions</h2>
+        <p>For questions about your data or to request help removing a record, email the developer.</p>
+        <p>Leave out private cards, personal details and live table codes.</p>
+        <a class="button" href="mailto:eyal.benzion@gmail.com?subject=Israeli%20Whist%20privacy">Email the developer</a>
+        <bdi dir="ltr">eyal.benzion@gmail.com</bdi>
+      </aside>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img width="34" height="34" alt="" src="mark.svg">Israeli Whist</a>
+      <nav aria-label="Footer">
+        <a href="index.html#rules">Rules</a>
+        <a href="index.html#scoring">Scoring</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
