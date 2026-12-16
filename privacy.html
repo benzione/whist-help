@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#042e2a">
-  <meta name="description" content="How Israeli Whist handles game data on your device and at online tables.">
-  <title>Data &amp; privacy · Israeli Whist</title>
+  <meta name="description" content="Privacy policy for Israeli Whist on Android, iPhone and iPad. Learn what stays on your device, what players share and how to request deletion.">
+  <title>Privacy policy · Israeli Whist</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="alternate" hreflang="en" href="privacy.html">
   <link rel="alternate" hreflang="he" href="he/privacy.html">
@@ -32,8 +32,8 @@
     <section class="felt subhero">
       <div class="wrap">
         <p class="eyebrow">Israeli Whist</p>
-        <h1>Data &amp; privacy</h1>
-        <p class="lead">What stays on your device and what’s shared when you play online.</p>
+        <h1>Privacy policy</h1>
+        <p class="lead">How Whist handles your data on Android, iPhone and iPad.</p>
       </div>
     </section>
     <div class="wrap two-col secondary">
@@ -41,20 +41,24 @@
         <h2>On your device</h2>
         <p>The app saves your solo game, including cards, bids and scores, so you can continue later. It remembers settings such as language, table size, scoring method, computer level and sound. If you play online, it also keeps your private-table nickname and the details needed to return to your current table.</p>
         <h2>When you play online</h2>
-        <p>Solo play works offline. When you open online play, Firebase Authentication assigns or reuses an anonymous player ID. You don’t have to provide an email address or password. The app uses Cloud Firestore to coordinate invitations, seats, deals and turns.</p>
+        <p>Solo play works offline. When you open <b>Play online</b>, Google’s Firebase Authentication assigns or reuses an anonymous player ID. You don’t have to provide an email address or password. Whist uses this ID to recognize your seat. It uses Google’s Cloud Firestore to synchronize invitations, seats, deals and turns across devices. Firebase encrypts data in transit.</p>
+        <p>Firebase Authentication uses IP addresses to help prevent abuse. On Android, Firebase also receives technical details such as the device model, operating system, installation source, app identifier and Firebase software versions to operate and improve its services. Whist has no ads or analytics SDK. Read more about <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
         <h2>Who sees table information?</h2>
-        <p>Room records include the table code, player IDs, nicknames, settings and table status. Public waiting tables appear in the lobby and use assigned nicknames. Anyone signed into the game who has a table code can look up the room details. Choose a nickname that does not identify you and share the code only with invited players.</p>
+        <p>Room records include the table code, player IDs, nicknames, settings, creation time and table status. Public waiting tables appear in the lobby and use assigned nicknames. Anyone signed into the game who has a table code can look up the room details. Choose a nickname that does not identify you and share the code only with invited players.</p>
+        <p>When you use <b>Share code</b>, the app you choose receives the invitation code. Android invitations also include a link to the game guide.</p>
         <h2>Cards and scores</h2>
         <p>The host’s device shuffles and deals all cards. The app stores each hand separately from the game record. Each player reads their own hand. The host’s device also reads hands for computer seats. The table shares the auction, contracts, cards already played and scores.</p>
         <h2>How long do games stay?</h2>
         <p>Starting a new solo game replaces the save for that table size. A guest who leaves before the deal gives up their seat. When a host closes a waiting table or a player ends an active game, the app requests deletion of that table and its game and hand records. Disconnecting alone does not delete a table. Abandoned tables may remain stored. Closing a table does not remove the anonymous player ID.</p>
+        <p>Firestore may cache recent table data on your device. Clearing app storage on Android can erase your saved games and access to your seat, but it does not close the online table.</p>
+        <p>Firebase Authentication keeps IP logs for a few weeks. It retains other authentication data until deletion is requested. Once the developer initiates deletion, Firebase says removal from its active systems and backups can take up to 180 days.</p>
         <h2>This website and support email</h2>
-        <p>This guide has no advertising, tracking scripts or analytics. The calculator works in your browser and does not send your scores anywhere. If you email support, the recipient sees your email address and the details you choose to send.</p>
+        <p>This guide has no advertising, tracking scripts or analytics. The calculator works in your browser and does not send your scores anywhere. Our website host, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>, logs visitors’ IP addresses for security. If you email <a href="support.html">support</a>, the developer uses your email address and the details you send to respond.</p>
       </section>
-      <aside class="felt contact">
+      <aside class="felt contact" id="deletion">
         <p class="eyebrow">Get in touch</p>
-        <h2>Privacy questions</h2>
-        <p>For questions about your data or to request help removing a record, email the developer.</p>
+        <h2>Privacy and deletion requests</h2>
+        <p>Email the developer to ask a question or request deletion of your online player or table data. Say what you want removed and when you played. The developer may need more information to identify your record.</p>
         <p>Leave out private cards, personal details and live table codes.</p>
         <a class="button" href="mailto:eyal.benzion@gmail.com?subject=Israeli%20Whist%20privacy">Email the developer</a>
         <bdi dir="ltr">eyal.benzion@gmail.com</bdi>
